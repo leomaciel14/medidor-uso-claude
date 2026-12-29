@@ -1,0 +1,47 @@
+MEDIDOR DE USO PARA CLAUDE
+Mostra na tela, sempre visível, o seu uso do Claude: janela de 5 horas e semana.
+
+VOCÊ PRECISA DE
+- Windows 10 ou 11
+- Um destes instalado: aplicativo do Claude (com a aba Code já aberta ao menos
+  uma vez), Claude Code ou a extensão do Claude no VS Code
+- Um plano com limite de 5 horas e semanal, como Pro ou Max
+Não precisa de administrador.
+
+COMO ABRIR
+1. Extraia o .zip para uma pasta sua (não abra de dentro do .zip).
+2. Dê dois cliques em "Medidor Claude.exe".
+3. Se o Windows mostrar um aviso, é porque o programa não tem assinatura digital.
+   Só continue se você confia em quem te enviou: "Mais informações" e depois
+   "Executar assim mesmo". Em PC da empresa, o TI pode bloquear.
+
+COMO USAR
+- Mover: arraste
+- Tamanho: rodinha do mouse em cima dele
+- Transparência: Ctrl + rodinha
+- Atualizar na hora: duplo clique (sozinho, atualiza a cada 3 minutos)
+- Mais opções, iniciar com o Windows e fechar: botão direito
+
+SE APARECER UMA MENSAGEM EM AMARELO
+- "Claude Code não encontrado": abra a aba Code no aplicativo do Claude uma vez,
+  ou instale o Claude Code. Depois dê um duplo clique no medidor.
+- "Botão direito: entrar na conta": clique com o botão direito no medidor, escolha
+  "Entrar na conta do Claude…" e faça o login no navegador. É só uma vez.
+- "O Claude não informou o uso": atualize o Claude.
+  Contas que usam chave de API não têm esses limites (pode aparecer o pedido de login).
+
+QUANDO APARECER "NOVA VERSÃO"
+Botão direito, "Baixar a versão…". Feche o medidor e troque o .exe pelo novo.
+
+PRIVACIDADE
+O programa só pergunta o uso ao Claude Code do seu próprio PC. Ele não lê sua
+senha nem seu token. Tamanho e posição ficam em %LOCALAPPDATA%\MedidorClaude.
+Uma vez por dia e ao abrir, ele consulta o GitHub só para saber se há versão nova.
+
+PARA REMOVER
+Desmarque "Iniciar com o Windows" no botão direito, feche e apague o arquivo.
+
+Feito por Leonardo Maciel. Licença MIT.
+https://www.linkedin.com/in/leonardo-boeira-maciel/
+https://github.com/leomaciel14/medidor-uso-claude
+Projeto pessoal, sem vínculo com a Anthropic.
